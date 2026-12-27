@@ -11,7 +11,7 @@ Space complexity: O(V + E) - one list per vertex plus two entries per road.
 
 # Congestion thresholds (configurable demonstration values).
 LOW_DENSITY = 0.40
-HIGH_DENSITY = 0.75
+HIGH_DENSITY =0.75
 
 # Every 1.0 of density adds 150% to the free-flow travel time estimate.
 CONGESTION_TIME_FACTOR = 1.5
